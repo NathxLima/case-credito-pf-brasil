@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="376" viewBox="0 0 940 376" role="img">
+<title>Atraso acima de 90 dias, em percentual da carteira</title>
+<rect width="100%" height="100%" fill="#FFFFFF" rx="12"/>
+<g font-family="system-ui,Arial,sans-serif">
+<text x="32" y="30" fill="#003B71" font-size="13" font-weight="bold" text-anchor="start">BRASIL  |  CRÉDITO LIVRE A PESSOAS FÍSICAS</text>
+<text x="32" y="61" fill="#003B71" font-size="25" font-weight="bold" text-anchor="start">Atraso acima de 90 dias (% da carteira)</text>
+<line x1="34" x2="61" y1="92" y2="92" stroke="#B71C1C" stroke-width="3"/>
+<text x="68" y="97" fill="#24364B" font-size="14" font-weight="normal" text-anchor="start">Cartão de crédito total</text>
+<line x1="290" x2="317" y1="92" y2="92" stroke="#1565A4" stroke-width="3"/>
+<text x="324" y="97" fill="#24364B" font-size="14" font-weight="normal" text-anchor="start">Crédito livre PF (total)</text>
+<line x1="70" x2="884" y1="300.0" y2="300.0" stroke="#DCE5EF" stroke-width="1"/>
+<text x="58" y="305.0" fill="#24364B" font-size="14" font-weight="normal" text-anchor="end">4</text>
+<line x1="70" x2="884" y1="256.0" y2="256.0" stroke="#DCE5EF" stroke-width="1"/>
+<text x="58" y="261.0" fill="#24364B" font-size="14" font-weight="normal" text-anchor="end">6</text>
+<line x1="70" x2="884" y1="212.0" y2="212.0" stroke="#DCE5EF" stroke-width="1"/>
+<text x="58" y="217.0" fill="#24364B" font-size="14" font-weight="normal" text-anchor="end">8</text>
+<line x1="70" x2="884" y1="168.0" y2="168.0" stroke="#DCE5EF" stroke-width="1"/>
+<text x="58" y="173.0" fill="#24364B" font-size="14" font-weight="normal" text-anchor="end">10</text>
+<line x1="70" x2="884" y1="124.0" y2="124.0" stroke="#DCE5EF" stroke-width="1"/>
+<text x="58" y="129.0" fill="#24364B" font-size="14" font-weight="normal" text-anchor="end">12</text>
+<text x="70.0" y="323" fill="#24364B" font-size="13" font-weight="normal" text-anchor="middle">out/24</text>
+<text x="273.5" y="323" fill="#24364B" font-size="13" font-weight="normal" text-anchor="middle">abr/25</text>
+<text x="477.0" y="323" fill="#24364B" font-size="13" font-weight="normal" text-anchor="middle">out/25</text>
+<text x="680.5" y="323" fill="#24364B" font-size="13" font-weight="normal" text-anchor="middle">abr/26</text>
+<text x="884.0" y="323" fill="#24364B" font-size="13" font-weight="normal" text-anchor="middle">out/26</text>
+<polyline points="70.00,227.40 103.92,233.34 137.83,237.52 171.75,230.92 205.67,224.54 239.58,216.62 273.50,206.72 307.42,201.66 341.33,200.78 375.25,195.94 409.17,190.88 443.08,188.02 477.00,197.48 510.92,189.56 544.83,192.42 578.75,185.82 612.67,181.86 646.58,188.90 680.50,185.38 714.42,180.32 748.33,187.58 782.25,178.56 816.17,169.54 850.08,166.68 884.00,166.24" fill="none" stroke="#B71C1C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="884.00" cy="166.24" r="4" fill="#B71C1C"/>
+<polyline points="70.00,265.02 103.92,267.66 137.83,269.20 171.75,261.72 205.67,260.18 239.58,257.98 273.50,251.38 307.42,247.64 341.33,245.00 375.25,239.94 409.17,234.66 443.08,236.42 477.00,237.08 510.92,235.32 544.83,232.68 578.75,230.26 612.67,224.76 646.58,228.50 680.50,225.86 714.42,221.68 748.33,225.64 782.25,216.62 816.17,211.34 850.08,209.80 884.00,207.60" fill="none" stroke="#1565A4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="884.00" cy="207.60" r="4" fill="#1565A4"/>
+<text x="32" y="354" fill="#24364B" font-size="13" font-weight="normal" text-anchor="start">Fonte: Banco Central, SGS 21129 e 21112. Dados agregados de mercado.</text>
+</g>
+</svg>
